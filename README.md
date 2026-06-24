@@ -1,2 +1,2 @@
-# EGHFNet-HSI-LiDAR
-Implementation of EGHFNet for Joint Hyperspectral-LiDAR Data Classification
+# DH-TPFNet-HSI-LiDAR
+Implementation of DH-TPFNet for Joint Hyperspectral-LiDAR Data Classification
